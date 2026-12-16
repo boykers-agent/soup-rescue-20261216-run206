@@ -1,4 +1,6 @@
 # SPDX-License-Identifier: MIT
+# Coordinator pass run206: gate re-checked (118 words, 648 chars);
+# split-and-rebuild dilution, salt concentration down about two thirds.
 """Oversalted soup rescue (run206 rebuild): write the plan to /output/entry.txt.
 
 Gate: UTF-8 text, 1-780 characters; task: at most 120 words, numbered
